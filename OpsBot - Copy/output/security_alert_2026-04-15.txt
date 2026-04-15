@@ -1,0 +1,9 @@
+ERROR Database connection failed
+CRITICAL Disk space low
+FAILED LOGIN attempt from IP 192.168.1.10
+FAILED LOGIN attempt from IP 10.0.0.5
+
+ SUMMARY  
+CRITICAL: 1
+ERROR: 1
+FAILED LOGIN: 2
